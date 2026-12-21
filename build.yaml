@@ -18,13 +18,9 @@
 #
 ---
 include:
-  - board: blackpill_f401cc
-    shield: pillzmod-kinesis-adv 
-  - board: blackpill_f401ce
-    shield: pillzmod-kinesis-adv
-  - board: blackpill_f411ce
-    shield: pillzmod-kinesis-adv
   - board: pillbug
     shield: pillzmod-kinesis-adv
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
   - board: pillbug
     shield: settings_reset
