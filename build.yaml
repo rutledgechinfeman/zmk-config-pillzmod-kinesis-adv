@@ -18,9 +18,9 @@
 #
 ---
 include:
-  - board: pillbug
+  - board: pillbug//zmk
     shield: pillzmod-kinesis-adv
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
-  - board: pillbug
+  - board: pillbug//zmk
     shield: settings_reset
